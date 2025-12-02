@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emoji Mixer - Dewaa Nizamm</title>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@300;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+      <link rel="stylesheet" href="maker.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Emoji Mixer</h1>
+            <p class="subtitle">Gabungkan dua emoji favorit Anda menjadi satu gambar unik!</p>
+        </header>
+
+        <div class="main-content">
+            <div class="emoji-selector">
+                <h2 class="section-title"><i class="fas fa-sliders-h"></i> Masukkan Emoji Sesuka Kalian</h2>
+                
+                <div class="emoji-input-group">
+                    <label for="emoji1"><i class="fas fa-smile"></i> Masukkan Emoji Pertama Kalian</label>
+                    <input type="text" id="emoji1" class="emoji-input" placeholder="Misal: 😒" maxlength="2" value="😒">
+                </div>
+                
+                <div class="emoji-input-group">
+                    <label for="emoji2"><i class="fas fa-smile-beam"></i> Masukkan Emoji Kedua Kalian</label>
+                    <input type="text" id="emoji2" class="emoji-input" placeholder="Misal: 🥶" maxlength="2" value="🥶">
+                </div>
+                
+                <div class="examples-section">
+                    <h3><i class="fas fa-lightbulb"></i> Coba Kombinasi Ini</h3>
+                    <div class="examples-grid">
+                        <div class="example-box" data-emoji1="😒" data-emoji2="🥶">
+                            <div class="example-emoji">😒 + 🥶</div>
+                            <div class="example-text">Kesal & Dingin</div>
+                        </div>
+                        <div class="example-box" data-emoji1="🗿" data-emoji2="👑">
+                            <div class="example-emoji">🗿 + 👑</div>
+                            <div class="example-text">Patung & Mahkota</div>
+                        </div>
+                        <div class="example-box" data-emoji1="🥶" data-emoji2="🤡">
+                            <div class="example-emoji">🥶 + 🤡</div>
+                            <div class="example-text">Dingin & Badut</div>
+                        </div>
+                        <div class="example-box" data-emoji1="🥵" data-emoji2="🫢">
+                            <div class="example-emoji">🥵 + 🫢</div>
+                            <div class="example-text">Panas & Terkejut</div>
+                        </div>
+                        <div class="example-box" data-emoji1="👑" data-emoji2="🤡">
+                            <div class="example-emoji">👑 + 🤡</div>
+                            <div class="example-text">Mahkota & Badut</div>
+                        </div>
+                        <div class="example-box" data-emoji1="😡" data-emoji2="🤯">
+                            <div class="example-emoji">😡 + 🤯</div>
+                            <div class="example-text">Marah & Meledak</div>
+                        </div>
+                        <div class="example-box" data-emoji1="🙂‍↔️" data-emoji2="👑">
+                            <div class="example-emoji">🙂‍↔️ + 👑</div>
+                            <div class="example-text">Netral & Mahkota</div>
+                        </div>
+                        <div class="example-box" data-emoji1="🥺" data-emoji2="🤡">
+                            <div class="example-emoji">🥺 + 🤡</div>
+                            <div class="example-text">Memohon & Badut</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="emoji-display">
+                <h2 class="section-title"><i class="fas fa-image"></i> Hasil Gabungan</h2>
+                
+                <div class="emoji-preview">
+                    <div class="emoji-box" id="previewEmoji1">😒</div>
+                    <div class="plus-icon"><i class="fas fa-plus"></i></div>
+                    <div class="emoji-box" id="previewEmoji2">🥶</div>
+                </div>
+                
+                <div class="result-box default" id="resultBox">
+                    <i class="fas fa-question"></i>
+                    <img id="resultImage" src="" alt="Emoji Gabungan">
+                </div>
+                
+                <div class="result-text" id="resultText">Masukkan dua emoji dan klik "Gabungkan"</div>
+                
+                <div class="buttons">
+                    <button class="btn btn-primary" id="mixBtn">
+                        <i class="fas fa-blender"></i> Gabungkan
+                    </button>
+                    <button class="btn btn-secondary" id="randomBtn">
+                        <i class="fas fa-random"></i> Acak Emoji
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h3><i class="fas fa-info-circle"></i> Cara Pakai</h3>
+            <ul>
+                <li>Masukkan dua emoji di kolom atas</li>
+                <li>Klik "Gabungkan" untuk membuat emoji campuran</li>
+                <li>Klik contoh emoji untuk coba kombinasi populer</li>
+                <li>Gunakan "Acak Emoji" untuk kombinasi tak terduga</li>
+                <li>Beberapa kombinasi mungkin tidak tersedia</li>
+                <li>Emoji akan digabung menjadi satu gambar unik</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="developer-name">Dewaa Nizamm</div>
+            <div class="copyright">© 2022 Emoji Mixer - Gabungkan Emoji Menjadi Satu</div>
+        </div>
+    </footer>
+
+    <script src="dewaamaker.js"></script>
+</body>
+</html>
